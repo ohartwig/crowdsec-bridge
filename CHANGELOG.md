@@ -1,3 +1,27 @@
+## [0.10.8](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/compare/v0.10.7...v0.10.8) (2026-12-03)
+
+### :repeat: Chores
+
+* **deps:** update dependency deptrac/deptrac to ^4.7.3 ([e013c66](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/e013c666ea1d5fd9801cf59c6e102f9b2c9561d9))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.3.87 ([2e94f7e](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/2e94f7ebe8df305f6a12a24bba548ad775902549))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.3.82 ([04610df](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/04610dfbdb2a007e576df9e1edae1c0e9dd5efbd))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.3.66 ([d236699](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/d23669982563ab86311a7d46d39067de0628a848))
+* **deps:** update lefthook hook images ([a7517d1](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/a7517d150c2ec16efc6f851e62d15455083201d0))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.3.51 ([aed485c](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/aed485ca076137a6c571e3861793906e907bb6aa))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.3.35 ([2a4f12e](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/2a4f12e4a916705364e57d8b1b9a6ea4a84d6e0e))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.3.15 ([869dfb6](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/869dfb6ee8d6a4a4b5aba7488c9e9ecbf5c31e4f))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.2.382 ([163de03](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/163de03f5f6740e8fde3fc3f40ec82bb32a918d6))
+* **deps:** update lefthook hook images ([ec3d9f0](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/ec3d9f0923306b4867adc12b9df17922bb7b2583))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.2.365 ([12e9621](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/12e9621b23e29643be571db1ac6e72e079ec8061))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.2.345 ([914adca](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/914adca2328522425c722ca64bb5254f029250d7))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.2.344 ([396d46b](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/396d46bdfd3d5ce5a52d33edbafa44b85371cd5c))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.2.331 ([91143cd](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/91143cd042387fd5257205369e1701c0de248c8d))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.2.330 ([1e99e4f](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/1e99e4f80253a3de853f2e9541e1e3e9a9e46d8d))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.2.305 ([d6febdd](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/d6febdda5e3a4be8f043538e0754231eb2c7dfb1))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.2.304 ([dee5bdc](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/dee5bdc720daf14039853f5b5587d183328741a2))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.2.275 ([718ece1](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/718ece1b075519829514cf858a46861aaa692aa8))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.2.274 ([d8afb8f](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/commit/d8afb8fb5da263dd0af4fa5a6ace2712083c5d08))
+
 ## [0.10.7](https://git.ole-hartwig.eu/ai-ready-platform/platform/crowdsec-bridge/compare/v0.10.6...v0.10.7) (2026-11-17)
 
 ### :bug: Fixes
